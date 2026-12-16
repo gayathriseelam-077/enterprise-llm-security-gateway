@@ -1,0 +1,17 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.env
+gateway.db
+*.sqlite3
+ollama.exe
+.idea/
+.vscode/
+.DS_Store
+
+ test_key.py
+app/test_key.py
+
+test_key.py
